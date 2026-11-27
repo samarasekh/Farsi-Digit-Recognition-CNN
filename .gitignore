@@ -1,0 +1,10 @@
+
+__pycache__/
+*.pyc
+.venv/
+venv/
+handwritten_farsi_cnn.keras
+*.h5
+Dataset/
+Train/
+Test/
